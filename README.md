@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./knit.svg" alt="knit" width="320">
-</p>
-
 # knit
 
 **A version control system and a from-scratch alternative to Git.**
